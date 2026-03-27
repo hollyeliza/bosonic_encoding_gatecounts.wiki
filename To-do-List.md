@@ -1,5 +1,3 @@
-## To do (Holly)
-
 - Make sure the paper optimization aligns with what was in the SI.
 
 - - Check the optimization of cirq.
