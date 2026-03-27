@@ -1,6 +1,6 @@
 - Make sure the paper optimization aligns with what was in the SI.
 
-- - Check the optimization of cirq.
+- Check the optimization of cirq.
 
 - Compare how qiskit, cirq and the paper optimize.
 
