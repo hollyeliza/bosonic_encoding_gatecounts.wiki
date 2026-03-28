@@ -1,0 +1,1 @@
+The CNOT counts obtained via 4 methods are plot against d for different encodings to see how the number of cnots for the bosonic displacement changes with d for different encodings (gray, unary, sb). I am trying to recreate the plots.
