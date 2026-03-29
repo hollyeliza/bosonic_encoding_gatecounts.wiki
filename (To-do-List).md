@@ -1,8 +1,14 @@
-- Make sure the paper optimization aligns with what was in the SI.
+- Cirq circuit production fix and write out optimisation process for cirq in wiki 
 
-- Check the optimization of cirq.
+- CNOT counts and plots for Cirq for all encodings
 
-- Compare how qiskit, cirq and the paper optimize.
+- Repeat for Qiskit implementation
+
+- Repeat for paper intuition
+
+- Repeat for paper equation
+
+- Cleanly write out the intuition of the CNOT ladder
 
 - Calculate CNOT counts for:
 
