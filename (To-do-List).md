@@ -2,6 +2,7 @@
 
 - what to do when the term is not Hermitian (coefficient is complex)
 - is this to do with taking the hermitian conjugate?
+- qiskit does not seem to mind the complex coefficients...
 
 2. CNOT counts and plots for Cirq for all encodings
 
