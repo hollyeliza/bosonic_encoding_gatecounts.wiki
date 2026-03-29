@@ -1,4 +1,4 @@
-1. Cirq circuit production fix and write out optimisation process for cirq in wiki 
+1. Cirq circuit production fix and write out optimisation process for cirq in wiki - done
 
 - what to do when the term is not Hermitian (coefficient is complex)
 
