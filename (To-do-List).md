@@ -1,6 +1,7 @@
 1. Cirq circuit production fix and write out optimisation process for cirq in wiki 
 
 - what to do when the term is not Hermitian (coefficient is complex)
+- is this to do with taking the hermitian conjugate?
 
 2. CNOT counts and plots for Cirq for all encodings
 
