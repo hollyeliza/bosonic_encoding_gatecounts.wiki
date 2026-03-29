@@ -1,25 +1,15 @@
-1. Cirq circuit production fix and write out optimisation process for cirq in wiki - done
+1. Cirq circuit production fix - done
 
-- what to do when the term is not Hermitian (coefficient is complex)
+2. Write out optimisation process for cirq in wiki
 
-From the paper:
-Non-Hermitian terms (i.e. Pauli strings with an imaginary coefficient) cancel out when we consider the sum  
+3. CNOT counts and plots for Cirq for all encodings
 
-$$
-\alpha \|l\rangle \langle l'| + \alpha^{*} \|l'\rangle \langle l|
-$$
+4. Repeat for Qiskit implementation
 
-- is this to do with taking the hermitian conjugate?
-- qiskit does not seem to mind the complex coefficients...
+5. Repeat for paper intuition
 
-2. CNOT counts and plots for Cirq for all encodings
+6. Repeat for paper equation
 
-3. Repeat for Qiskit implementation
+7. Cleanly write out the intuition of the CNOT ladder
 
-4. Repeat for paper intuition
-
-5. Repeat for paper equation
-
-6. Cleanly write out the intuition of the CNOT ladder
-
-7. Clean up the README (use it for the paper)
+8. Clean up the README (use it for the paper)
