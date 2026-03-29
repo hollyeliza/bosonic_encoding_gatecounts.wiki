@@ -1,5 +1,7 @@
 1. Cirq circuit production fix and write out optimisation process for cirq in wiki 
 
+- what to do when the term is not Hermitian (coefficient is complex)
+
 2. CNOT counts and plots for Cirq for all encodings
 
 3. Repeat for Qiskit implementation
