@@ -12,4 +12,6 @@
 
 7. Cleanly write out the intuition of the CNOT ladder
 
-8. Clean up the README (use it for the paper)
+8. Pylint
+
+9. Clean up the README (use it for the paper)
