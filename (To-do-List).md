@@ -2,6 +2,8 @@
 
 2. Write out optimisation process for cirq in wiki and the entire workflow to get the counts (will repeat same pattern for qiskit and papers)
 
+- unsure if the optimization has done anything as the count before and after seems to be the same ...
+
 3. CNOT counts and plots for Cirq for all encodings - done
 
 4. Look at CNOT counts of Cirq before optimization
