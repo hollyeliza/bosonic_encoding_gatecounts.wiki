@@ -1,4 +1,4 @@
-Qiskit counts and plot
+Qiskit counts and plot. Follow the same implementaitom as cirq
 
 1. Cirq circuit production fix - done
 
