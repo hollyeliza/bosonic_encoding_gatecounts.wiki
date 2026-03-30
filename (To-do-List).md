@@ -2,7 +2,9 @@
 
 2. Write out optimisation process for cirq in wiki
 
-3. CNOT counts and plots for Cirq for all encodings
+3. CNOT counts and plots for Cirq for all encodings - done
+
+4. Look at CNOT counts of Cirq before optimization
 
 4. Repeat for Qiskit implementation
 
