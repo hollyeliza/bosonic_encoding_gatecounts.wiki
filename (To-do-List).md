@@ -15,3 +15,5 @@
 7. Pylint
 
 8. Clean up the README (use it for the paper)
+
+The overcounting relative to the paper may be because the hermitian conjugate doesn't need to be included for the diagonal terms
