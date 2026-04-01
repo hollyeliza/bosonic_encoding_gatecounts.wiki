@@ -4,7 +4,7 @@
 
 3. Write out optimisation process for cirq in wiki and the entire workflow to get the counts (will repeat same pattern for qiskit and papers)
 
-- unsure if the optimization has done anything as the count before and after seems to be the same ...
+- unsure if the crirq optimization has done anything as the count before and after seems to be the same ...
 
 4. Cleanly write out the intuition of the CNOT ladder
 
